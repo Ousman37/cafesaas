@@ -1,0 +1,80 @@
+// locales/es/common.json
+{
+  "nav": {
+    "demo": "Demo",
+    "features": "Características",
+    "pricing": "Precios",
+    "dashboard": "Panel",
+    "login": "Iniciar Sesión",
+    "getStarted": "Comenzar",
+    "signOut": "Cerrar Sesión"
+  },
+  "hero": {
+    "title": "El TPV Moderno para Cafeterías",
+    "subtitle": "Pedidos QR, fidelización digital y control de desperdicios en una plataforma bonita",
+    "cta": "Prueba Gratuita",
+    "demo": "Ver Demo en Vivo"
+  },
+  "features": {
+    "title": "Todo lo que tu Cafetería Necesita",
+    "subtitle": "Optimiza operaciones, aumenta ingresos y crea experiencias excepcionales para clientes",
+    "qr": {
+      "title": "Pedidos con Código QR",
+      "description": "Los clientes escanean, piden y pagan en 30 segundos. Sin descargar app. Sin esperar al camarero.",
+      "benefits": [
+        "Reduce errores de pedido en 90%",
+        "Aumenta rotación de mesas en 25%",
+        "Funciona en cualquier smartphone"
+      ],
+      "stats": "30s tiempo promedio de pedido"
+    },
+    "loyalty": {
+      "title": "Fidelización Digital",
+      "description": "Seguimiento automático \"compra 10, lleva 1 gratis\" por teléfono. Sin tarjetas de plástico. Sin sellos.",
+      "benefits": [
+        "40% más de tasa de retención",
+        "Notificaciones SMS para recompensas", 
+        "Seguimiento del valor de vida del cliente"
+      ],
+      "stats": "40% aumento en retención"
+    },
+    "waste": {
+      "title": "Control de Desperdicios",
+      "description": "Registra productos no vendidos diariamente. Recibe sugerencias de preparación con IA. Ahorra €200–400/mes.",
+      "benefits": [
+        "Reduce desperdicios en 18–25%",
+        "Optimiza cantidades de preparación diaria",
+        "Seguimiento automático del costo de desperdicios"
+      ],
+      "stats": "€300/mes de ahorro promedio"
+    }
+  },
+  "pricing": {
+    "title": "Precios Sencillos y Transparentes",
+    "subtitle": "Comienza gratis por 14 días. Sin tarjeta de crédito. Cancela cuando quieras.",
+    "starter": {
+      "name": "Básico",
+      "price": "€49",
+      "period": "/mes",
+      "description": "Perfecto para cafeterías pequeñas que comienzan"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "€99", 
+      "period": "/mes",
+      "description": "Ideal para cafeterías en crecimiento con personal múltiple"
+    },
+    "enterprise": {
+      "name": "Empresa",
+      "price": "€199",
+      "period": "/mes", 
+      "description": "Para cadenas de cafeterías multi-sede"
+    },
+    "cta": {
+      "trial": "Prueba Gratuita",
+      "contact": "Contactar Ventas"
+    },
+    "trialNote": "Prueba de 14 días gratis • Sin tarjeta de crédito",
+    "includes": "Todos los planes incluyen procesamiento de pagos Stripe (2.9% + €0.25 por transacción), análisis en tiempo real y diseño responsive."
+  }
+}

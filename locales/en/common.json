@@ -1,0 +1,120 @@
+// locales/en/common.json
+{
+  "nav": {
+    "demo": "Demo",
+    "features": "Features",
+    "pricing": "Pricing",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "getStarted": "Get Started",
+    "signOut": "Sign Out"
+  },
+  "hero": {
+    "title": "The Modern POS for Cafés",
+    "subtitle": "QR ordering, digital loyalty, and waste tracking in one beautiful platform",
+    "cta": "Start Free Trial",
+    "demo": "View Live Demo"
+  },
+  "features": {
+    "title": "Everything Your Café Needs",
+    "subtitle": "Streamline operations, boost revenue, and create exceptional customer experiences",
+    "qr": {
+      "title": "QR Code Ordering",
+      "description": "Customers scan, order, and pay in 30 seconds. No app download. No waiting for the waiter.",
+      "benefits": [
+        "Reduce order errors by 90%",
+        "Increase table turnover by 25%", 
+        "Works on any smartphone"
+      ],
+      "stats": "30s avg. order time"
+    },
+    "loyalty": {
+      "title": "Digital Loyalty",
+      "description": "Automatic \"buy 10, get 1 free\" tracking via phone number. No plastic cards. No stamping.",
+      "benefits": [
+        "40% higher retention rate",
+        "SMS notifications for rewards",
+        "Customer lifetime value tracking"
+      ],
+      "stats": "40% retention boost"
+    },
+    "waste": {
+      "title": "Waste Tracking", 
+      "description": "Log unsold items daily. Get AI-powered prep suggestions. Save €200–400/month.",
+      "benefits": [
+        "Reduce waste by 18–25%",
+        "Optimize daily prep quantities",
+        "Track cost of waste automatically"
+      ],
+      "stats": "€300/mo avg. savings"
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Start free for 14 days. No credit card required. Cancel anytime.",
+    "starter": {
+      "name": "Starter",
+      "price": "€49",
+      "period": "/month",
+      "description": "Perfect for small cafés getting started"
+    },
+    "pro": {
+      "name": "Pro", 
+      "price": "€99",
+      "period": "/month",
+      "description": "Best for growing cafés with multiple staff"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "€199", 
+      "period": "/month",
+      "description": "For multi-location café chains"
+    },
+    "features": {
+      "qr": "QR Code Ordering System",
+      "loyalty": "Digital Loyalty Program",
+      "analytics": "Basic Analytics Dashboard",
+      "unlimited": "Unlimited Monthly Orders",
+      "support": "Email & Chat Support",
+      "payments": "Stripe Payment Processing",
+      "waste": "Advanced Waste Tracking", 
+      "staff": "Staff Accounts (3 users)",
+      "sms": "SMS Order Notifications",
+      "priority": "Priority Phone Support",
+      "branding": "Custom Branding",
+      "advanced": "Advanced Analytics",
+      "unlimitedStaff": "Unlimited Staff Accounts",
+      "api": "Custom API Integrations",
+      "multiLocation": "Multi-location Management",
+      "dedicated": "Dedicated Account Manager",
+      "whiteLabel": "White-label Solutions",
+      "training": "Onboarding Training"
+    },
+    "cta": {
+      "trial": "Start Free Trial",
+      "contact": "Contact Sales"
+    },
+    "trialNote": "14-day free trial • No credit card",
+    "includes": "All plans include Stripe payment processing (2.9% + €0.25 per transaction), real-time analytics, and mobile-responsive design."
+  },
+  "auth": {
+    "login": {
+      "title": "Café Owner Login",
+      "subtitle": "Access your café dashboard",
+      "email": "Email",
+      "password": "Password", 
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Register here"
+    },
+    "register": {
+      "title": "Create Account",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Register",
+      "hasAccount": "Already have an account?",
+      "login": "Login here"
+    }
+  }
+}

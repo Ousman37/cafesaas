@@ -10,6 +10,16 @@
 !.yarn/releases
 !.yarn/versions
 
+
+# cafesaas/.gitignore
+
+# Environment files
+.env*.local
+.env
+
+# History
+.history
+
 # testing
 /coverage
 
